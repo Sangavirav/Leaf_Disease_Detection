@@ -1,0 +1,51 @@
+body {
+	font-family: Arial, sans-serif;
+}
+
+#upload-form {
+	width: 50%;
+	margin: 40px auto;
+	padding: 20px;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#image-upload {
+	width: 100%;
+	height: 200px;
+	margin-bottom: 20px;
+}
+
+#upload-button {
+	background-color: #4CAF50;
+	color: #fff;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+#upload-button:hover {
+	background-color: #3e8e41;
+}
+
+#result-container {
+	width: 50%;
+	margin: 40px auto;
+	padding: 20px;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#predicted-disease {
+	font-size: 24px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+
+#confidence-level {
+	font-size: 18px;
+	color: #666;
+}
